@@ -34,3 +34,5 @@ cd ~/robot_autonomy && taskset -c 2-5,16,17 uv run --extra test pytest -q
 - At most 2 worker processes, pinned `taskset -c 2-5,16,17`; never CPUs 22-23. Never touch /dev/ttyACM*, CAN, cameras.
 - Never commit data, recordings, private paths or secrets: this repo is meant to go public.
 - Reports: `/home/bam/robot_autonomy/reports/<name>-<date>.html`.
+
+@AGENTS.md
